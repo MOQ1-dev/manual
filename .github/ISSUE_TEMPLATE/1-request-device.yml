@@ -1,0 +1,24 @@
+name: Request a device
+description: A device you want opened up for agents.
+title: "Device: "
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: Type, brand or model, or a link.
+    validations:
+      required: true
+  - type: textarea
+    id: build
+    attributes:
+      label: What you'd build
+    validations:
+      required: true
+  - type: dropdown
+    id: units
+    attributes:
+      label: Units
+      options: ["1 to 5", "10 to 200", "500+"]
+    validations:
+      required: true

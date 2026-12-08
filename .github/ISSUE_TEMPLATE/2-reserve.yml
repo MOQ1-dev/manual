@@ -1,0 +1,27 @@
+name: Reserve units
+description: Get in line for a real device.
+title: "Reserve: "
+body:
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options: ["band-qc-01", "ring-qc-01", "glasses (planned)"]
+    validations:
+      required: true
+  - type: input
+    id: quantity
+    attributes:
+      label: Quantity
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Ship to (country)
+    validations:
+      required: true
+  - type: textarea
+    id: build
+    attributes:
+      label: What you're building (optional)

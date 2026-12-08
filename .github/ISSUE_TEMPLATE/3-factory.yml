@@ -1,0 +1,22 @@
+name: Factory partner
+description: You make hardware and want builders on it.
+title: "Factory: "
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device(s)
+    validations:
+      required: true
+  - type: input
+    id: certs
+    attributes:
+      label: Certifications you hold
+      description: CE, FCC, others.
+  - type: textarea
+    id: contact
+    attributes:
+      label: How to reach you
+      description: This issue is public. Share only what you're happy to show.
+    validations:
+      required: true
