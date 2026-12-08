@@ -17,9 +17,13 @@ This repo is our website. How we work, what we charge, what we ask of factories:
 5. [For factories](5%20-%20For%20factories.md)
 6. [Reading list](6%20-%20Reading%20list.md)
 
+## What we believe
+
+Shenzhen already builds the bodies; agents can now write the brains. We publish the wiring, so a kid anywhere with an agent and one device can teach it something new.
+
 ## Who we are
 
-A small crew of curious people in Shenzhen. Shenzhen already builds the bodies; agents can now write the brains. We publish the wiring, so a kid anywhere with an agent and one device can teach it something new.
+A small crew of curious people in Shenzhen.
 
 ## Contact
 
