@@ -19,4 +19,4 @@
 - Wellness devices, not medical devices.
 - We only ship where the device is certified.
 
-Ordering opens soon on [MOQ1.dev](https://moq1.dev). Until then, [open an issue](../../issues) with the device and quantity.
+Ordering opens soon on [MOQ1.dev](https://moq1.dev). Until then, [open an issue](https://github.com/MOQ1-dev/manual/issues/new/choose) with the device and quantity.
