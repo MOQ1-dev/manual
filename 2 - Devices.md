@@ -20,4 +20,4 @@ Same platform as the band. Proof that the second device on a platform takes hour
 
 ## Want another device?
 
-[Open an issue](https://github.com/MOQ1-dev/manual/issues/new/choose): the device, what you'd build, how many units.
+[Open an issue](https://github.com/MOQ1-dev/manual/issues/new?title=Device%3A%20&body=Device%20%28name%20or%20link%29%3A%20%0AWhat%20you%27d%20build%3A%20%0AUnits%20%281-5%2C%2010-200%2C%20500%2B%29%3A%20): the device, what you'd build, how many units.

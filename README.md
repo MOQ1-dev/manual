@@ -25,6 +25,6 @@ A small crew of curious people in Shenzhen. We think a kid anywhere, with an age
 
 ## Contact
 
-[Open an issue](https://github.com/MOQ1-dev/manual/issues/new/choose) · [MOQ1.dev](https://moq1.dev)
+[Reserve units](https://github.com/MOQ1-dev/manual/issues/new?title=Reserve%3A%20&body=Device%3A%20%0AQuantity%3A%20%0AShip%20to%20%28country%29%3A%20%0AWhat%20you%27re%20building%20%28optional%29%3A%20) · [Request a device](https://github.com/MOQ1-dev/manual/issues/new?title=Device%3A%20&body=Device%20%28name%20or%20link%29%3A%20%0AWhat%20you%27d%20build%3A%20%0AUnits%20%281-5%2C%2010-200%2C%20500%2B%29%3A%20) · [Factory partner](https://github.com/MOQ1-dev/manual/issues/new?title=Factory%3A%20&body=Device%28s%29%3A%20%0ACertifications%20%28CE%2C%20FCC%2C%20other%29%3A%20%0AHow%20to%20reach%20you%20%28this%20issue%20is%20public%29%3A%20) · [MOQ1.dev](https://moq1.dev)
 
 The code repo opens soon. This manual is [CC BY 4.0](LICENSE).
