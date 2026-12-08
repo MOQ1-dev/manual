@@ -17,4 +17,4 @@ Builders now build with agents. They won't read a Chinese PDF or start with 1,00
 
 ## Start
 
-Send one sample and your SDK. We write the spec, build the twin, verify it, publish. [Open an issue](../../issues) or reach us at [moq1.dev](https://moq1.dev).
+Send one sample and your SDK. We write the spec, build the twin, verify it, publish. [Open an issue](../../issues) or reach us at [MOQ1.dev](https://moq1.dev).

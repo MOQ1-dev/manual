@@ -23,6 +23,6 @@ A small crew of curious people in Shenzhen. We think a kid anywhere in the world
 
 ## Contact
 
-[Open an issue](../../issues) · [moq1.dev](https://moq1.dev)
+[Open an issue](../../issues) · [MOQ1.dev](https://moq1.dev)
 
 The code repo opens soon. This manual is [CC BY 4.0](LICENSE).
