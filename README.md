@@ -2,11 +2,9 @@
 
 **MOQ: 1.**
 
-Shenzhen already builds the bodies. Agents can now write the brains. What's missing is the wiring.
+Shenzhen makes the best affordable hardware in the world. To teach it anything new you need 1,000 units, a WeChat contact and a PDF in Chinese. Your agent can't read any of it.
 
-Today that wiring is locked: 1,000-unit minimums, a WeChat contact, a PDF in Chinese. Your agent can't read any of it.
-
-MOQ1 publishes it. Every device comes with its full protocol, written for agents, and a twin: a simulator that speaks the same bytes. Teach the device something new tonight, on the twin. Buy one unit when it works. Scale with the same factory and the same code.
+MOQ1 opens it up. Every device comes with its full protocol, written for agents, and a twin: a simulator that speaks the same bytes. Teach the device something new tonight, on the twin. Buy one unit when it works. Scale with the same factory and the same code.
 
 This repo is our website. How we work, what we charge, what we ask of factories: all here.
 
@@ -21,7 +19,7 @@ This repo is our website. How we work, what we charge, what we ask of factories:
 
 ## Who we are
 
-A small crew of curious people in Shenzhen. We think a kid anywhere, with an agent and one device, should be able to teach it something new.
+A small crew of curious people in Shenzhen. Shenzhen already builds the bodies; agents can now write the brains. We publish the wiring, so a kid anywhere with an agent and one device can teach it something new.
 
 ## Contact
 
