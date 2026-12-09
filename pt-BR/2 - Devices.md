@@ -1,4 +1,4 @@
-<!-- manual-i18n: source="2 - Devices.md" sha256="26a8d39d779933733b3630b13f86f4fdc2a139ba45ea275c659ad61bd6fe1441" -->
+<!-- manual-i18n: source="2 - Devices.md" sha256="9cc66fcff60ae0bb5dccf2204f46a4ccac771a7bb31e9f6b40ceb8ddc2006b93" -->
 _traduzido do inglês; se houver diferença, o inglês prevalece. [original em inglês](../2%20-%20Devices.md)_
 
 # 2 - dispositivos
@@ -6,7 +6,7 @@ _traduzido do inglês; se houver diferença, o inglês prevalece. [original em i
 | dispositivo | tipo | twin | hardware real | pedido |
 |---|---|---|---|---|
 | `band-qc-01` | pulseira sem tela | pronto | em verificação esta semana | em breve |
-| `ring-qc-01` | anel inteligente | em andamento | em verificação esta semana | em breve |
+| `ring-qc-01` | anel inteligente | pronto | ainda não verificado | em breve |
 | óculos | óculos inteligentes | planejado | planejado | planejado |
 
 ## band-qc-01
@@ -19,7 +19,7 @@ sem tela, para o dia todo, bateria longa.
 
 ## ring-qc-01
 
-mesma plataforma da pulseira. prova de que o segundo dispositivo de uma plataforma leva horas, não semanas.
+mesma plataforma da pulseira. prova de que o segundo dispositivo de uma plataforma leva horas, não semanas. o twin dele já roda e fala a especificação inteira; nada foi verificado num anel real ainda, então construa primeiro em cima do twin.
 
 ## quer outro dispositivo?
 

@@ -1,6 +1,6 @@
 # 3 - agent prompts
 
-paste into any agent. write in your own language. (they point at the code repo, which opens soon.)
+paste into any agent. write in your own language. (they point at the code repo, [github.com/MOQ1-dev/moq1](https://github.com/MOQ1-dev/moq1).)
 
 **build an app**
 

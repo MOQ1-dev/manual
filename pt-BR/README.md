@@ -1,4 +1,4 @@
-<!-- manual-i18n: source="README.md" sha256="affbd38a68dea3f31fdfbebe94b43ea992d0da420d8f2dd0dba523dbf5f86491" -->
+<!-- manual-i18n: source="README.md" sha256="8089ea4efeee00fe67f768ad41e3bf096d79ac06efb3d39185b3f5a08dae4a8c" -->
 _traduzido do inglês; se houver diferença, o inglês prevalece. [original em inglês](../README.md)_
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="../brand/moq1-mark-white.svg"><img src="../brand/moq1-mark-black.svg" alt="MOQ1" width="72" height="72"></picture>
@@ -45,6 +45,6 @@ um pequeno grupo de pessoas curiosas em shenzhen.
 
 [reservar unidades](https://github.com/MOQ1-dev/manual/issues/new?title=Reserve%3A%20&body=Device%3A%20%0AQuantity%3A%20%0AShip%20to%20%28country%29%3A%20%0AWhat%20you%27re%20building%20%28optional%29%3A%20) · [pedir um dispositivo](https://github.com/MOQ1-dev/manual/issues/new?title=Device%3A%20&body=Device%20%28name%20or%20link%29%3A%20%0AWhat%20you%27d%20build%3A%20%0AUnits%20%281-5%2C%2010-200%2C%20500%2B%29%3A%20) · [fábrica parceira](https://github.com/MOQ1-dev/manual/issues/new?title=Factory%3A%20&body=Device%28s%29%3A%20%0ACertifications%20%28CE%2C%20FCC%2C%20other%29%3A%20%0AHow%20to%20reach%20you%20%28this%20issue%20is%20public%29%3A%20) · [MOQ1.dev](https://github.com/MOQ1-dev)
 
-o repositório do código abre em breve. este manual é [CC BY 4.0](../LICENSE).
+o código, as especificações e o twin: [github.com/MOQ1-dev/moq1](https://github.com/MOQ1-dev/moq1). este manual é [CC BY 4.0](../LICENSE).
 
 legal: bem-estar, não médico · fornecido no estado em que se encontra · [aviso legal](7%20-%20Disclaimer.md) · [privacidade](8%20-%20Privacy.md)

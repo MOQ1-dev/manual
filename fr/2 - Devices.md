@@ -1,4 +1,4 @@
-<!-- manual-i18n: source="2 - Devices.md" sha256="26a8d39d779933733b3630b13f86f4fdc2a139ba45ea275c659ad61bd6fe1441" -->
+<!-- manual-i18n: source="2 - Devices.md" sha256="9cc66fcff60ae0bb5dccf2204f46a4ccac771a7bb31e9f6b40ceb8ddc2006b93" -->
 _traduit de l'anglais ; en cas de différence, l'anglais fait foi. [original en anglais](../2%20-%20Devices.md)_
 
 # 2 - appareils
@@ -6,7 +6,7 @@ _traduit de l'anglais ; en cas de différence, l'anglais fait foi. [original en 
 | appareil | type | jumeau | vrai matériel | commande |
 |---|---|---|---|---|
 | `band-qc-01` | bracelet sans écran | prêt | vérification cette semaine | bientôt |
-| `ring-qc-01` | bague connectée | en cours | vérification cette semaine | bientôt |
+| `ring-qc-01` | bague connectée | prêt | pas encore vérifié | bientôt |
 | lunettes | lunettes connectées | prévu | prévu | prévu |
 
 ## band-qc-01
@@ -19,7 +19,7 @@ sans écran, toute la journée, longue autonomie.
 
 ## ring-qc-01
 
-même plateforme que le bracelet. la preuve que le deuxième appareil d'une plateforme prend des heures, pas des semaines.
+même plateforme que le bracelet. la preuve que le deuxième appareil d'une plateforme prend des heures, pas des semaines. son jumeau tourne déjà et parle toute la spécification ; rien n'est encore vérifié sur une vraie bague, alors construis d'abord sur le jumeau.
 
 ## envie d'un autre appareil ?
 

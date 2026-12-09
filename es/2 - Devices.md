@@ -1,4 +1,4 @@
-<!-- manual-i18n: source="2 - Devices.md" sha256="26a8d39d779933733b3630b13f86f4fdc2a139ba45ea275c659ad61bd6fe1441" -->
+<!-- manual-i18n: source="2 - Devices.md" sha256="9cc66fcff60ae0bb5dccf2204f46a4ccac771a7bb31e9f6b40ceb8ddc2006b93" -->
 _traducido del inglés; si difieren, prevalece el inglés. [original en inglés](../2%20-%20Devices.md)_
 
 # 2 - dispositivos
@@ -6,7 +6,7 @@ _traducido del inglés; si difieren, prevalece el inglés. [original en inglés]
 | dispositivo | tipo | gemelo | hardware real | pedido |
 |---|---|---|---|---|
 | `band-qc-01` | banda sin pantalla | listo | verificando esta semana | pronto |
-| `ring-qc-01` | anillo inteligente | en curso | verificando esta semana | pronto |
+| `ring-qc-01` | anillo inteligente | listo | aún sin verificar | pronto |
 | gafas | gafas inteligentes | planeado | planeado | planeado |
 
 ## band-qc-01
@@ -19,7 +19,7 @@ sin pantalla, para todo el día, batería larga.
 
 ## ring-qc-01
 
-misma plataforma que la banda. prueba de que el segundo dispositivo de una plataforma toma horas, no semanas.
+misma plataforma que la banda. prueba de que el segundo dispositivo de una plataforma toma horas, no semanas. su gemelo ya funciona y habla toda la especificación; todavía no hay nada verificado en un anillo real, así que construye primero contra el gemelo.
 
 ## ¿quieres otro dispositivo?
 

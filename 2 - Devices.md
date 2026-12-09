@@ -3,7 +3,7 @@
 | device | type | twin | real hardware | order |
 |---|---|---|---|---|
 | `band-qc-01` | screenless band | ready | verifying this week | soon |
-| `ring-qc-01` | smart ring | in progress | verifying this week | soon |
+| `ring-qc-01` | smart ring | ready | not verified yet | soon |
 | glasses | smart glasses | planned | planned | planned |
 
 ## band-qc-01
@@ -16,7 +16,7 @@ screenless, all-day, long battery.
 
 ## ring-qc-01
 
-same platform as the band. proof that the second device on a platform takes hours, not weeks.
+same platform as the band. proof that the second device on a platform takes hours, not weeks. its twin runs today and speaks the whole spec; nothing is verified on a real ring yet, so build against the twin first.
 
 ## want another device?
 

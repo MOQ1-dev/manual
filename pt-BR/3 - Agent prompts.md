@@ -1,9 +1,9 @@
-<!-- manual-i18n: source="3 - Agent prompts.md" sha256="9897ef74395cf2a8ff081cbc41e3154bdc546a1652ac1cfafd9a7e7b7e119797" -->
+<!-- manual-i18n: source="3 - Agent prompts.md" sha256="75d7f291dee867a550b81c93646e43637f5b651b597629b0d2ac5a3cbebc38c1" -->
 _traduzido do inglês; se houver diferença, o inglês prevalece. [original em inglês](../3%20-%20Agent%20prompts.md)_
 
 # 3 - prompts para agentes
 
-cole em qualquer agente. escreva no seu idioma. (eles apontam para o repositório do código, que abre em breve.)
+cole em qualquer agente. escreva no seu idioma. (eles apontam para o repositório do código, [github.com/MOQ1-dev/moq1](https://github.com/MOQ1-dev/moq1).)
 
 **construir um app**
 
