@@ -1,19 +1,21 @@
-# 1 - How MOQ1 works
+# 1 - how MOQ1 works
 
 ```
 spec → twin → your agent builds → 1 unit → pilot → production
 ```
 
-**Spec.** One file per device, `device.yaml`: every command and response, with hex examples. Each field says how we know it: verified on hardware, community, vendor doc, or unknown. We never guess a byte.
+**spec.** one file per device, `device.yaml`: every command and response, with hex examples. each field says how we know it: verified on hardware, community, vendor doc, or unknown. we never guess a byte.
 
-**Platform.** Devices from different factories often share a chip and a protocol. We write the platform once; each device adds only what differs.
+**platform.** devices from different factories often share a chip and a protocol. we write the platform once; each device adds only what differs.
 
-**Twin.** Speaks the device's exact bytes, bad days included: dropped connections, low battery, band off the wrist.
+**twin.** speaks the device's exact bytes, bad days included: dropped connections, low battery, band off the wrist.
 
-**Your agent.** Any agent. `AGENTS.md`, a CLI with `--json` on every command, and an MCP server.
+**your agent.** any agent. `AGENTS.md`, a CLI with `--json` on every command, and an MCP server.
 
-**Real unit.** Same code. Flip from twin to hardware with one switch.
+**real unit.** same code. flip from twin to hardware with one switch.
 
-**White-label app.** Web, Android, iOS. Works with every device. Fork it, change one file, ship it under your brand.
+**white-label app.** web, android, ios. works with every device. fork it, change one file, ship it under your brand.
 
-**What we don't do:** medical claims (no blood pressure, no glucose), lock-in, hidden prices.
+**what we don't do:** medical claims (no blood pressure, no glucose), lock-in, hidden prices.
+
+**disclaimer.** software is provided as-is with no warranty, MOQ1 devices are wellness devices, not medical devices, builders are responsible for the laws where their users are, and MOQ1 does not receive or store their users' data. see [7 - disclaimer](7%20-%20Disclaimer.md).
