@@ -1,4 +1,4 @@
-# 0 - brand
+# brand
 
 the MOQ1 mark, black and white, shown at the top of the manual's READMEs. the masters, the
 other sizes and the rules for using the mark live in the code repo:
