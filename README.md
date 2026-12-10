@@ -1,8 +1,8 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="brand/moq1-mark-white.svg"><img src="brand/moq1-mark-black.svg" alt="MOQ1" width="72" height="72"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="0%20-%20brand/moq1-mark-white.svg"><img src="0%20-%20brand/moq1-mark-black.svg" alt="MOQ1" width="72" height="72"></picture>
 
 # start here
 
-english · [português (brasil)](pt-BR/README.md) · [español](es/README.md) · [français](fr/README.md) · [中文（工厂篇）](zh-CN/5%20-%20For%20factories.md)
+english · [português (brasil)](translations/pt-br/README.md) · [español](translations/es/README.md) · [français](translations/fr/README.md) · [中文（工厂篇）](translations/zh-cn/5%20-%20for%20factories.md)
 
 **MOQ: 1.**
 
@@ -14,19 +14,19 @@ this repo is our website. how we work, what we charge, what we ask of factories:
 
 ## start
 
-1. [how MOQ1 works](1%20-%20How%20MOQ1%20works.md)
-2. [devices](2%20-%20Devices.md)
-3. [agent prompts](3%20-%20Agent%20prompts.md)
-4. [ordering, from 1 unit to production](4%20-%20Ordering,%20from%201%20unit%20to%20production.md)
-5. [for factories](5%20-%20For%20factories.md)
-6. [reading list](6%20-%20Reading%20list.md)
+1. [how MOQ1 works](1%20-%20how%20MOQ1%20works.md)
+2. [devices](2%20-%20devices.md)
+3. [agent prompts](3%20-%20agent%20prompts.md)
+4. [ordering, from 1 unit to production](4%20-%20ordering,%20from%201%20unit%20to%20production.md)
+5. [for factories](5%20-%20for%20factories.md)
+6. [reading list](6%20-%20reading%20list.md)
 
 ## try it
 
 - [playground](https://moq1.dev/playground/): the device twin and an app, side by side in your browser. nothing to install.
 - [hosted app](https://moq1.dev/app/): the white-label app on its own, talking to a twin in the page.
-- [devices](2%20-%20Devices.md): the band and the ring, what they measure and what is still unknown.
-- [agent prompts](3%20-%20Agent%20prompts.md): ready-to-paste prompts to build, rebrand or add a device with your agent.
+- [devices](2%20-%20devices.md): the band and the ring, what they measure and what is still unknown.
+- [agent prompts](3%20-%20agent%20prompts.md): ready-to-paste prompts to build, rebrand or add a device with your agent.
 - [reserve a unit](https://moq1.dev/reserve/): reservations open soon; the "reserve units" link below already takes a note.
 - community: discord is opening soon. until then, [open an issue](https://github.com/MOQ1-dev/manual/issues).
 
@@ -44,4 +44,4 @@ a small crew of curious people in shenzhen.
 
 the code, specs and twin: [github.com/MOQ1-dev/moq1](https://github.com/MOQ1-dev/moq1). this manual is [CC BY 4.0](LICENSE).
 
-legal: wellness, not medical · provided as-is · [disclaimer](7%20-%20Disclaimer.md) · [privacy](8%20-%20Privacy.md)
+legal: wellness, not medical · provided as-is · [disclaimer](7%20-%20disclaimer.md) · [privacy](8%20-%20privacy.md)
