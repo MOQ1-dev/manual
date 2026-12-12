@@ -43,7 +43,7 @@ builders, tell us what you want a band or a ring to do, and which device we shou
 
 - [manual](https://github.com/MOQ1-dev/manual): start here. the whole path, from first idea to a real unit, in plain language.
 - [code](https://github.com/MOQ1-dev/moq1): the protocol docs, the device twins, the CLI, the MCP server and the SDK.
-- [playground](https://moq1.dev/playground/): the twin and an app in your browser, nothing to install.
+- [playground](https://moq1.dev/playground/): the twin and an app in your browser, nothing to install. what each panel does, with "try this" steps: [the playground guide](https://github.com/MOQ1-dev/moq1/blob/main/docs/playground.md).
 
 ## contact
 

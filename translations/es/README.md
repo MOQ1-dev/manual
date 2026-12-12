@@ -46,7 +46,7 @@ si construyes cosas, cuéntanos qué quieres que haga una pulsera o un anillo, y
 
 - [manual](https://github.com/MOQ1-dev/manual): empieza aquí. todo el camino, de la primera idea a una unidad real, en lenguaje sencillo.
 - [código](https://github.com/MOQ1-dev/moq1): los docs del protocolo, los gemelos digitales de los dispositivos, el CLI, el servidor MCP y el SDK.
-- [playground](https://moq1.dev/playground/?lang=es): el gemelo y una app en tu navegador, nada que instalar.
+- [playground](https://moq1.dev/playground/?lang=es): el gemelo y una app en tu navegador, nada que instalar. qué hace cada panel, con pasos para probar: [la guía del playground](https://github.com/MOQ1-dev/moq1/blob/main/docs/playground.md) (en inglés).
 
 ## contacto
 

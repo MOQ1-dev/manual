@@ -46,7 +46,7 @@ si tu construis des choses, dis-nous ce que tu veux qu'un bracelet ou une bague 
 
 - [manual](https://github.com/MOQ1-dev/manual) : commence ici. tout le chemin, de la première idée à une unité réelle, en langage simple.
 - [code](https://github.com/MOQ1-dev/moq1) : la doc du protocole, les jumeaux numériques des appareils, le CLI, le serveur MCP et le SDK.
-- [playground](https://moq1.dev/playground/?lang=fr) : le jumeau et une app dans ton navigateur, rien à installer.
+- [playground](https://moq1.dev/playground/?lang=fr) : le jumeau et une app dans ton navigateur, rien à installer. ce que fait chaque panneau, avec des étapes à essayer : [le guide du playground](https://github.com/MOQ1-dev/moq1/blob/main/docs/playground.md) (en anglais).
 
 ## contact
 

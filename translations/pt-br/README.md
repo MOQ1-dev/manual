@@ -46,7 +46,7 @@ quem constrói: conte o que você quer que uma pulseira ou um anel faça, e qual
 
 - [manual](https://github.com/MOQ1-dev/manual): comece aqui. o caminho inteiro, da primeira ideia a uma unidade real, em linguagem simples.
 - [código](https://github.com/MOQ1-dev/moq1): os docs do protocolo, os gêmeos digitais dos dispositivos, o CLI, o servidor MCP e o SDK.
-- [playground](https://moq1.dev/playground/?lang=pt): o twin e um app no seu navegador, nada para instalar.
+- [playground](https://moq1.dev/playground/?lang=pt): o twin e um app no seu navegador, nada para instalar. o que cada painel faz, com passos para experimentar: [o guia do playground](https://github.com/MOQ1-dev/moq1/blob/main/docs/playground.md) (em inglês).
 
 ## contato
 
